@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kursfabrikken AI</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;width:100%;height:100%}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto;color:#fff;background:#000}
+    a{color:inherit;text-decoration:none}
+.hero{
+  width:100vw;height:100vh;
+  position:relative;
+  overflow:hidden;
+  background:#000;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Bakgrunnsbilde som beveger seg subtilt */
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:-6%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.68) 0%, rgba(0,0,0,.38) 60%),
+    url('/hero.jpg') center center / contain no-repeat;
+  background-color:#000;
+  transform: translate3d(0,0,0) scale(1.06);
+  filter: saturate(1.05) contrast(1.05);
+  animation: heroFloat 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Futuristisk lys-/glow-overlay */
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:-12%;
+  background:
+    radial-gradient(600px 420px at 25% 30%, rgba(120,170,255,.18), transparent 60%),
+    radial-gradient(700px 480px at 75% 20%, rgba(120,255,210,.12), transparent 58%),
+    radial-gradient(900px 600px at 55% 85%, rgba(255,120,220,.08), transparent 62%);
+  mix-blend-mode: screen;
+  opacity:.85;
+  animation: glowDrift 18s ease-in-out infinite;
+  pointer-events:none;
+}
+
+/* Sørg for at innholdet ligger over bakgrunnen */
+.nav, .hero-content{
+  position:relative;
+  z-index:1;
+}
+
+/* Subtil “float” (parallax-ish) */
+@keyframes heroFloat{
+  0%   { transform: translate3d(-1.2%, -1.0%, 0) scale(1.06); }
+  50%  { transform: translate3d( 1.0%,  1.2%, 0) scale(1.09); }
+  100% { transform: translate3d(-1.2%, -1.0%, 0) scale(1.06); }
+}
+
+/* Rolig bevegelse i lyset */
+@keyframes glowDrift{
+  0%   { transform: translate3d(-2%, -1%, 0) scale(1.0); opacity:.78; }
+  50%  { transform: translate3d( 2%,  1%, 0) scale(1.04); opacity:.92; }
+  100% { transform: translate3d(-2%, -1%, 0) scale(1.0); opacity:.78; }
+}
+
+/* Respekter “Reduced motion” */
+@media (prefers-reduced-motion: reduce){
+  .hero::before, .hero::after{
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+    .nav{
+      display:flex;justify-content:flex-end;align-items:center;
+      padding:22px 40px;gap:12px;flex-wrap:nowrap;
+    }
+    .navBtn{
+      display:inline-flex;align-items:center;justify-content:center;
+      height:42px;padding:0 18px;border-radius:999px;
+      border:1px solid rgba(255,255,255,.65);
+      font-weight:900;font-size:16px;white-space:nowrap;
+      background: rgba(0,0,0,.10);
+      backdrop-filter: blur(6px);
+    }
+    .navBtn:hover{ background: rgba(255,255,255,.10); }
+    .hero-content{flex:1;display:flex;align-items:center;padding:0 40px;max-width:1200px;}
+    .text{max-width:560px}
+    h1{font-size:52px;line-height:1.08;margin:0 0 18px}
+    h1 span{color:#b7dcff}
+    p{font-size:20px;line-height:1.55;margin:0;opacity:.95}
+    .buttons{margin-top:28px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+    .btn{padding:14px 30px;font-size:16px;border-radius:12px;border:none;cursor:pointer;font-weight:900;display:inline-flex;align-items:center;justify-content:center;}
+    .primary{background:#f59e0b;color:#000}
+    .secondary{background:transparent;color:#fff;border:1px solid #fff}
+    .primary:hover,.secondary:hover{transform:translateY(-1px)}
+    .primary:active,.secondary:active{transform:translateY(1px)}
+    @media (max-width:900px){
+      .hero-content{padding:0 22px}
+      h1{font-size:40px}
+      p{font-size:18px}
+      .nav{padding:18px 18px}
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <nav class="nav">
+      <a class="navBtn" href="/les-mer">Kurs</a>
+      <a class="navBtn" href="/kjop">Kjøp tilgang</a>
+      <a class="navBtn" href="/login">Logg inn</a>
+    </nav>
+
+    <div class="hero-content">
+      <div class="text">
+        <h1>Lag egne kurs<br><span>med hjelp av AI</span></h1>
+        <p>Lær hvordan du kan lage dine egne online-kurs ved hjelp av kunstig intelligens.</p>
+        <div class="buttons">
+          <a class="btn primary" href="/kjop">Kom i gang</a>
+          <a class="btn secondary" href="/les-mer">Les mer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

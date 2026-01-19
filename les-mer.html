@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kursfabrikken AI – Les mer</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box} html,body{margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto;color:#fff;background:#0b0b0b}
+    a{color:inherit;text-decoration:none}
+    .navBtn{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.65);font-weight:900;background:rgba(0,0,0,.10);backdrop-filter:blur(6px)}
+    .page{min-height:100vh;background:radial-gradient(1000px 500px at 10% 0%, rgba(183,220,255,.12), transparent 55%), #0b0b0b;padding:28px 18px 70px}
+    .pageInner{max-width:1050px;margin:0 auto}
+    .pageTop{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0 22px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:22px}
+    .brand{font-weight:1000;letter-spacing:.2px;font-size:18px;opacity:.95}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .card{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;background:rgba(255,255,255,.04);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+    .cardHeader{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+    .icon{width:38px;height:38px;border-radius:14px;background:rgba(183,220,255,.16);border:1px solid rgba(183,220,255,.20);display:flex;align-items:center;justify-content:center;font-weight:1000}
+    .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.18);margin-top:10px}
+    .list{margin:12px 0 0;padding-left:18px;opacity:.95;line-height:1.6}
+    .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:14px 22px;font-size:15px;border-radius:12px;border:none;cursor:pointer;font-weight:1000;display:inline-flex;align-items:center;justify-content:center}
+    .primary{background:#f59e0b;color:#000}
+    .secondary{background:transparent;color:#fff;border:1px solid #fff}
+    .disabled{opacity:.55;cursor:not-allowed}
+    .faqWrap{margin-top:22px}
+    details{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+    summary{cursor:pointer;font-weight:900}
+    @media(max-width:900px){.grid2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="pageInner">
+      <div class="pageTop">
+        <div class="brand">Kursfabrikken AI</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="navBtn" href="/">Til forsiden</a>
+          <a class="navBtn" href="/kjop">Kjøp tilgang</a>
+          <a class="navBtn" href="/login">Logg inn</a>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <section class="card">
+          <div class="cardHeader">
+            <div class="icon">①</div>
+            <div>
+              <h2 style="margin:0;font-size:22px">Kurs 1</h2>
+              <div class="badge">Tilgjengelig nå • 249 kr</div>
+            </div>
+          </div>
+
+          <p style="margin:10px 0 0;font-size:16px;opacity:.95;line-height:1.6">
+            10 steg-for-steg-videoer som tar deg fra A–Å: idé, struktur, opptak og publisering – slik at du kan lansere og selge ditt eget nettkurs.
+          </p>
+
+          <ul class="list">
+            <li>10 videoer (steg-for-steg)</li>
+            <li>Idé → struktur → innhold → publisering</li>
+            <li>Pris, salgsside og lansering</li>
+          </ul>
+
+          <div class="actions">
+            <a class="btn primary" href="/kjop">Kjøp tilgang</a>
+            <a class="btn secondary" href="/kurs">Åpne kurset</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="cardHeader">
+            <div class="icon">②</div>
+            <div>
+              <h2 style="margin:0;font-size:22px">Kurs 2</h2>
+              <div class="badge">Kommer snart • Pris ikke satt</div>
+            </div>
+          </div>
+
+          <p style="margin:10px 0 0;font-size:16px;opacity:.95;line-height:1.6">
+            Lær å bygge din egen kurs-nettside: design, betaling og tilgang. Steg-for-steg viser vi hvordan du setter opp en salgs- og videoplattform med AI-hjelp.
+          </p>
+
+          <ul class="list">
+            <li>Kode + design med AI-støtte</li>
+            <li>Betaling, tilgang og videoportal</li>
+            <li>Oppsett som denne nettsiden</li>
+          </ul>
+
+          <div class="actions">
+            <button class="btn secondary disabled" disabled>Kurs 2 kommer snart</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="faqWrap">
+        <h3 style="margin:0 0 10px;font-weight:1000">FAQ</h3>
+
+        <details>
+          <summary>Hvordan får jeg tilgang etter betaling?</summary>
+          <p style="margin:10px 0 0;font-size:14px;opacity:.92">
+            Etter betaling får du tilgangskode. Du kan alltid logge inn igjen med e-post + kode på /login.
+          </p>
+        </details>
+
+        <details>
+          <summary>Kan jeg fortsette senere på en annen enhet?</summary>
+          <p style="margin:10px 0 0;font-size:14px;opacity:.92">
+            Ja – bruk /login med samme e-post og tilgangskoden din.
+          </p>
+        </details>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

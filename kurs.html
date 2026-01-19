@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kursfabrikken AI – Kurs 1</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box} html,body{margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto;color:#fff;background:#0b0b0b}
+    a{color:inherit;text-decoration:none}
+    .navBtn{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.65);font-weight:900;background:rgba(0,0,0,.10);backdrop-filter:blur(6px)}
+    .page{min-height:100vh;background:radial-gradient(1000px 500px at 10% 0%, rgba(183,220,255,.12), transparent 55%), #0b0b0b;padding:28px 18px 70px}
+    .pageInner{max-width:1050px;margin:0 auto}
+    .pageTop{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0 22px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:22px}
+    .brand{font-weight:1000;letter-spacing:.2px;font-size:18px;opacity:.95}
+    .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.18)}
+    .videogrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+    .videocard{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);border-radius:16px;padding:12px}
+    .videotop{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+    .videonr{width:30px;height:30px;border-radius:10px;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.22);display:flex;align-items:center;justify-content:center;font-weight:1000}
+    .videoframe{position:relative;width:100%;padding-top:56.25%;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#000}
+    .videoframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    @media(max-width:900px){.videogrid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="pageInner">
+      <div class="pageTop">
+        <div class="brand">Kursfabrikken AI</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="navBtn" href="/">Forside</a>
+          <a class="navBtn" href="/les-mer">Les mer</a>
+          <a class="navBtn" href="/loggut">Logg ut</a>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start">
+        <div>
+          <h1 style="margin:0;font-size:28px;font-weight:1000">Kurs 1 – videoportal</h1>
+          <p style="margin:6px 0 0;opacity:.9;max-width:820px">
+            Start med video 1 og jobb deg gjennom i rekkefølge – eller hopp til det du trenger.
+          </p>
+        </div>
+        <div class="badge">Tilgang aktiv • 10 videoer</div>
+      </div>
+
+      <div class="videogrid">
+        <!-- Bytt VIDEO_ID_1..10 til dine ekte Vimeo-ID-er -->
+        <article class="videocard"><div class="videotop"><div class="videonr">1</div><div style="font-weight:1000">1. Introduksjon</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">2</div><div style="font-weight:1000">2. Tema og målgruppe</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_2" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">3</div><div style="font-weight:1000">3. Kursstruktur</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_3" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">4</div><div style="font-weight:1000">4. Manus og opptak</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_4" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">5</div><div style="font-weight:1000">5. Spill inn proft</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_5" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">6</div><div style="font-weight:1000">6. Redigering</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_6" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">7</div><div style="font-weight:1000">7. Pris og pakking</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_7" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">8</div><div style="font-weight:1000">8. Salgsside</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_8" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">9</div><div style="font-weight:1000">9. Markedsføring</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_9" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+        <article class="videocard"><div class="videotop"><div class="videonr">10</div><div style="font-weight:1000">10. Lansering</div></div><div class="videoframe"><iframe src="https://player.vimeo.com/video/VIDEO_ID_10" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></article>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
